@@ -57,7 +57,7 @@ No. The rating filter is a minimum. Review count has both a minimum and a maximu
 CSV on every plan, XLSX from Starter, JSON from Growth. Free has all three. Asking for a format that is not in your plan returns `403`; the CSV always has every lead.
 
 **Which columns do I get?**
-Up to 23, listed in the [README](../README.md#the-23-fields). Free, Growth and Scale include all 23, and Starter includes 16.
+Up to 23, listed in the [README](../README.md#the-23-fields). Every plan includes all 23.
 
 **Is there an email column?**
 No. The results have no email column.

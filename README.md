@@ -189,7 +189,7 @@ There is no maximum rating filter.
 | Service Options | `service_options` | Service options |
 | Scraped At | `scraped_at` | When the row was collected |
 
-Free, Growth and Scale include all 23. Starter includes 16: the 23 without Description, Hours, Price Level, Temporarily Closed, Review Breakdown, Last Updated By Owner and Service Options. A column that is not in your plan is left out of the file and named in the search's `dropped_fields`. `GET /fields` returns this list and needs no key.
+Every plan includes all 23. A field is empty when the listing doesn't show it. `GET /fields` returns this list and needs no key.
 
 ## How a search runs
 
