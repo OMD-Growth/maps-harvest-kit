@@ -213,7 +213,7 @@ Every plan includes all 23. A field is empty when the listing doesn't show it. `
 
 ## Pricing
 
-Paid plans from $19 a month: Starter with 1,000 credits is $19 a month, Growth with 5,000 credits is $49 a month and Scale with 20,000 credits is $128 a month. Need one list? Buy credits once, from 100 credits, at $0.020 a credit without a plan. [See pricing](https://www.mapsharvest.com/pricing?utm_source=github&utm_medium=kit&utm_campaign=maps-harvest-kit).
+Paid plans from $19 a month: Starter with 1,000 credits is $19 a month, Growth with 5,000 credits is $49 a month and Scale with 20,000 credits is $128 a month. Need one list? Buy credits once, from 100 credits, at $0.025 a credit, with or without a plan. [See pricing](https://www.mapsharvest.com/pricing?utm_source=github&utm_medium=kit&utm_campaign=maps-harvest-kit).
 
 ## More
 
