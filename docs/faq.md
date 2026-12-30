@@ -26,7 +26,7 @@ Send `max_total_results`. The search stops at exactly that many leads. A search 
 Starting a search returns `402`. Top up or pick a plan on the [pricing page](https://www.mapsharvest.com/pricing?utm_source=github&utm_medium=kit&utm_campaign=maps-harvest-kit).
 
 **What do the paid plans cost?**
-Paid plans from $19 a month: Starter with 1,000 credits is $19 a month, Growth with 5,000 credits is $49 a month and Scale with 20,000 credits is $128 a month. You can also buy credits once, from 100 credits, at $0.020 a credit without a plan.
+Paid plans from $19 a month: Starter with 1,000 credits is $19 a month, Growth with 5,000 credits is $49 a month and Scale with 20,000 credits is $128 a month. You can also buy credits once, from 100 credits, at $0.025 a credit, with or without a plan.
 
 ## Searches
 
